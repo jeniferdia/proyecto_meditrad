@@ -13,7 +13,6 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
       "supportsTablet": true,
       "bundleIdentifier": "com.jenifer_2003.proyecto_meditrad"
     },
